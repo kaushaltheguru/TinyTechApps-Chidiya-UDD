@@ -1,0 +1,6 @@
+{
+  "name": "Chidiya Udd",
+  "description": "Fast-paced offline two-player Indian reflex party game played face-to-face on one phone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

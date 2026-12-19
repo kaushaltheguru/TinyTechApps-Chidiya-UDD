@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Chidiya Udd</string>
+    <string name="home_subtitle">Face-to-Face Reflex Duel</string>
+    <string name="home_badge_offline">100% Offline • 2 Players • 1 Phone</string>
+    <string name="action_start_game">Start Game</string>
+    <string name="action_how_to_play">How to Play</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_play_again">Play Again</string>
+    <string name="action_back_home">Back to Home</string>
+    <string name="action_resume">Resume Game</string>
+    <string name="action_restart_match">Restart Match</string>
+    <string name="action_exit_match">Exit to Home</string>
+    <string name="action_save_settings">Save Settings</string>
+    <string name="how_to_play_title">How to Play Chidiya Udd</string>
+    <string name="settings_title">Game Settings</string>
+    <string name="pause_title">Game Paused</string>
+    <string name="tap_hint_fly">TAP IF IT CAN FLY!</string>
+    <string name="round_label">ROUND %1$d</string>
+    <string name="score_progress">%1$s / %2$d</string>
+    <string name="cd_home_hero">Festive illustration of a sparrow flying beside a colorful Indian kite</string>
+    <string name="cd_pause_button">Pause game and open options</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_settings_button">Open game settings</string>
+    <string name="cd_trophy">Victory trophy icon</string>
+    <string name="library_title">Item Library (DB)</string>
+    <string name="action_open_item_library">Open Item Library (DB View)</string>
+    <string name="action_add_item">Add Item</string>
+    <string name="action_add_to_library">Add Item</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="action_reset_original_600">Reset 600</string>
+    <string name="dialog_add_item_title">Add New Item</string>
+    <string name="dialog_edit_item_title">Edit Item</string>
+    <string name="match_history_title">Match History</string>
+    <string name="action_match_history">Last 10 Match History</string>
+    <string name="cd_switch_landscape_mode">Rotate game to side-by-side landscape mode</string>
+    <string name="cd_switch_portrait_mode">Rotate game to face-to-face portrait mode</string>
+</resources>
