@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Chidiya Udd</title>
+  <meta name="description" content="Privacy Policy for Chidiya Udd, a 100% offline two-player Android reflex game." />
+  <style>
+    :root {
+      --teal: #00796B;
+      --teal-soft: #E0F2F1;
+      --teal-ink: #004D40;
+      --amber: #D97706;
+      --amber-soft: #FEF3C7;
+      --amber-ink: #78350F;
+      --ink: #1D2636;
+      --muted: #526071;
+      --bg: #FBF8F3;
+      --surface: #FFFFFF;
+      --border: #E5E0D8;
+      --code-bg: #F1EFEA;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--teal-soft) 0%, #FFF8EC 100%);
+      border: 1.5px solid rgba(0, 121, 107, 0.22);
+      border-radius: 24px;
+      padding: 30px 24px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .badge-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--teal);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .hero-subtitle {
+      margin: 0 auto 14px;
+      max-width: 540px;
+      color: var(--teal-ink);
+      font-size: 1rem;
+    }
+
+    .meta-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(0, 121, 107, 0.2);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--ink);
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .highlight-chip {
+      border-radius: 16px;
+      padding: 14px 10px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+
+    .highlight-chip.teal {
+      background: var(--teal-soft);
+      color: var(--teal-ink);
+      border-color: rgba(0, 121, 107, 0.18);
+    }
+
+    .highlight-chip.amber {
+      background: var(--amber-soft);
+      color: var(--amber-ink);
+      border-color: rgba(217, 119, 6, 0.22);
+    }
+
+    .highlight-chip strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 2px;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+
+    li strong {
+      color: var(--ink);
+    }
+
+    .code-box {
+      background: var(--code-bg);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 10px 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 520px) {
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+
+      section.card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge-icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" focusable="false">
+          <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+        </svg>
+      </div>
+      <h1>Privacy Policy — Chidiya Udd</h1>
+      <p class="hero-subtitle">
+        Your privacy stays on your phone. Chidiya Udd works 100% offline with zero data collection,
+        zero ads, and no internet connection required.
+      </p>
+      <div class="meta-pill">Effective: December 18, 2026 &bull; App Version 3.0</div>
+    </header>
+
+    <div class="highlights">
+      <div class="highlight-chip teal">
+        <strong>No Internet</strong>
+        Zero network requests
+      </div>
+      <div class="highlight-chip amber">
+        <strong>No Ads or Trackers</strong>
+        Zero third-party SDKs
+      </div>
+      <div class="highlight-chip teal">
+        <strong>On-Device Only</strong>
+        Data never leaves phone
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>1. Information We Do Not Collect</h2>
+      <p>
+        Chidiya Udd (Android package <code>com.aistudio.chidiyaudd.kxmpzq</code>) is a 100% offline,
+        two-player reflex game played on a single device. The developer does <strong>not</strong> collect,
+        transmit, sell, rent, or share any personal or device information.
+      </p>
+      <ul>
+        <li><strong>No account or sign-in:</strong> No email address, phone number, username, or profile is required.</li>
+        <li><strong>No internet permission:</strong> The app does not request <code>android.permission.INTERNET</code> and cannot send data to any external server.</li>
+        <li><strong>No analytics or advertising:</strong> No ad networks, crash reporters, cookies, or tracking identifiers are included.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Permissions Used</h2>
+      <p>Chidiya Udd requests only one normal, install-time Android permission:</p>
+      <div class="code-box">
+        <code>android.permission.VIBRATE</code>
+        <p style="margin-top: 6px; font-size: 0.92rem; color: var(--muted);">
+          Used solely for optional tactile haptic feedback during player taps, buzzers, and victory celebrations.
+          You can turn this off anytime inside <strong>Game Settings &rarr; Sound Effects &amp; Haptics</strong>.
+        </p>
+      </div>
+      <p style="color: var(--muted); font-size: 0.94rem;">
+        The app does not request camera, microphone, location, contacts, storage, notifications, or network permissions.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Data Stored Locally on Your Device</h2>
+      <p>
+        All game preferences and progress are stored strictly inside the app's private storage on your phone:
+      </p>
+      <ul>
+        <li><strong>Game Settings:</strong> Round timer, non-flying auto-dismiss timer, second-player wait window, target winning score, audio/haptics toggle, seating layout mode, and optional local player display names (stored in Android <code>SharedPreferences</code>).</li>
+        <li><strong>Match History:</strong> Up to your last 10 completed match results (player names, scores, round counts, fastest reaction times, and accuracy percentages).</li>
+        <li><strong>Custom Item Library:</strong> Saved locally as <code>user_items_library.json</code> only if you add, edit, or delete items in the Item Library.</li>
+        <li><strong>Android Auto Backup:</strong> Standard Android Auto Backup is enabled on the app (<code>android:allowBackup="true"</code>). Depending on your device settings, Android may back up your local app preferences to your personal Google account. These backups are never accessible to the developer.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Your Controls &amp; Data Deletion</h2>
+      <p>You have complete control over all data stored locally by Chidiya Udd:</p>
+      <ul>
+        <li><strong>Clear Match History:</strong> Open <em>Match History</em> and tap the trash icon to permanently erase all saved matches.</li>
+        <li><strong>Reset Item Library:</strong> Open <em>Settings &rarr; Item Library &rarr; Reset 600</em> to discard all custom edits and restore the original 600 bundled items.</li>
+        <li><strong>Disable Haptics &amp; Audio:</strong> Toggle off <em>Sound Effects &amp; Haptics</em> anytime in Game Settings.</li>
+        <li><strong>Remove All Data:</strong> Uninstalling Chidiya Udd or clearing its app storage in Android Settings removes all local data from your device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Third-Party Services &amp; Children's Privacy</h2>
+      <p>
+        Chidiya Udd contains no third-party advertising SDKs, analytics services, social media integrations,
+        in-app purchases, or tracking links. Because the app never collects or transmits personal information,
+        it is suitable for families and players of all ages and does not knowingly collect personal data from children.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        If a future version of Chidiya Udd introduces features that change how data is handled, this page
+        and the in-app Privacy Policy will be updated before those changes take effect.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy or the Chidiya Udd app, please contact the developer:
+      </p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:support@tinytechapps.com">support@tinytechapps.com</a>
+      </p>
+    </section>
+
+    <footer>
+      Chidiya Udd &bull; 100% Offline Two-Player Reflex Game &bull; Effective December 18, 2026
+    </footer>
+  </main>
+</body>
+</html>

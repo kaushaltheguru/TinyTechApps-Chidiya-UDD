@@ -68,6 +68,11 @@ fun ChidiyaUddApp(
                     navController.navigate(ROUTE_MATCH_HISTORY) {
                         launchSingleTop = true
                     }
+                },
+                onOpenPrivacyPolicy = {
+                    navController.navigate(ROUTE_PRIVACY_POLICY) {
+                        launchSingleTop = true
+                    }
                 }
             )
         }
@@ -136,6 +141,19 @@ fun ChidiyaUddApp(
                         launchSingleTop = true
                     }
                 },
+                onOpenPrivacyPolicy = {
+                    navController.navigate(ROUTE_PRIVACY_POLICY) {
+                        launchSingleTop = true
+                    }
+                },
+                onNavigateBack = {
+                    navController.popBackStack()
+                }
+            )
+        }
+
+        composable(route = ROUTE_PRIVACY_POLICY) {
+            PrivacyPolicyScreen(
                 onNavigateBack = {
                     navController.popBackStack()
                 }

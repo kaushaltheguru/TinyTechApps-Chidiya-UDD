@@ -34,4 +34,6 @@
     <string name="action_match_history">Last 10 Match History</string>
     <string name="cd_switch_landscape_mode">Rotate game to side-by-side landscape mode</string>
     <string name="cd_switch_portrait_mode">Rotate game to face-to-face portrait mode</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="action_privacy_policy">Privacy Policy</string>
 </resources>

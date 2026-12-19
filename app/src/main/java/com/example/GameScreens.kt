@@ -46,6 +46,7 @@ import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Policy
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.ScreenRotation
 import androidx.compose.material.icons.rounded.Settings
@@ -153,7 +154,8 @@ fun HomeScreen(
     onSelectLayoutMode: (PlayLayoutMode) -> Unit,
     onStartGame: () -> Unit,
     onOpenSettings: () -> Unit,
-    onOpenMatchHistory: () -> Unit
+    onOpenMatchHistory: () -> Unit,
+    onOpenPrivacyPolicy: () -> Unit
 ) {
     var showHowToPlayDialog by remember { mutableStateOf(false) }
     val isSideBySide = uiState.settings.playLayoutMode == PlayLayoutMode.SIDE_BY_SIDE
@@ -390,6 +392,29 @@ fun HomeScreen(
                         },
                         style = MaterialTheme.typography.titleMedium,
                         color = DeepIndigoInk
+                    )
+                }
+
+                Spacer(modifier = Modifier.height(6.dp))
+
+                // Subtle Privacy Policy Link for direct access from Home
+                TextButton(
+                    onClick = onOpenPrivacyPolicy,
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("home_privacy_policy_button")
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Policy,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        text = stringResource(id = R.string.action_privacy_policy),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
             }
@@ -1310,6 +1335,7 @@ fun SettingsScreen(
         playLayoutMode: PlayLayoutMode
     ) -> Unit,
     onOpenItemLibrary: () -> Unit,
+    onOpenPrivacyPolicy: () -> Unit,
     onNavigateBack: () -> Unit
 ) {
     val currentSettings = uiState.settings
@@ -1722,6 +1748,41 @@ fun SettingsScreen(
                         Text(
                             text = stringResource(id = R.string.action_open_item_library),
                             style = MaterialTheme.typography.titleMedium
+                        )
+                    }
+                }
+
+                // Privacy & Legal Card
+                SettingsSectionCard(title = "Privacy & Legal") {
+                    Text(
+                        text = "Chidiya Udd runs 100% offline with zero data collection, no ads, and no tracking. Review permissions and on-device storage details.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+
+                    OutlinedButton(
+                        onClick = {
+                            saveCurrentSettings()
+                            onOpenPrivacyPolicy()
+                        },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 52.dp)
+                            .testTag("privacy_policy_button"),
+                        shape = RoundedCornerShape(14.dp),
+                        border = BorderStroke(1.dp, PeacockTealPrimary)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Policy,
+                            contentDescription = null,
+                            tint = PeacockTealPrimary,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = stringResource(id = R.string.action_privacy_policy),
+                            style = MaterialTheme.typography.titleMedium,
+                            color = PeacockTealPrimary
                         )
                     }
                 }
